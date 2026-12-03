@@ -11,6 +11,12 @@ The script loads controller profiles and register definitions from `config.yaml`
 | `rmcs-3001` | Rhino RMCS-3001-V2 3-phase BLDC motor controller | 1-247 |
 | `rmcs-6611` | Rhino RMCS-6611 24-48 V DC, 750 W BLDC motor driver | 1-247 |
 
+## 🔧 Hardware Reference
+
+| RMCS-3001 | RMCS-6611 |
+| --- | --- |
+| <img src="docs/RMCS-3001.jpg" alt="RMCS-3001 controller" width="500"> | <img src="docs/RMCS-6611.jpg" alt="RMCS-6611 controller" width="500"> |
+
 ## Requirements
 
 - Python 3.12 or newer
