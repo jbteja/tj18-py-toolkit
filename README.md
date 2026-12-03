@@ -34,3 +34,23 @@ Also, the idea is to design a "mature" starting point for Python projects, where
 - `.gitattributes`: Hardens the repo against CRLF/LF line-ending issues.
 - `devcontainer`: An instant development environment, targeted for VS Code but adaptable to other IDEs.
 - `logging`: A clean, filtered logging setup that can be easily imported into any script.
+
+## ✏️ Miscellaneous & Notes
+
+### 1. Repository Naming Convention
+
+Before I started naming projects in a sequence, I had worked on many projects. When I went back to reuse content or refer to specific details, I usually struggled to find them or had already lost track of them.
+
+Over time, I decided to standardize the naming with “TJ” and continue using it consistently, grouping and organizing both old and new projects into a structured sequence.
+
+Not all projects can be shared publicly because of client restrictions or ownership agreements. As a result, the sequence may have gaps where some projects are not listed or documented. However, I maintain a private record of all projects for my reference and learning.
+
+### 2. Privacy‑First Assets
+
+All images in this repository have been stripped of metadata to protect privacy and sensitive information. This ensures that no unintended data is shared when the images are viewed or downloaded.
+
+```bash
+exiftool -all= -P -overwrite_original *.png
+exiftool -all= -P -overwrite_original *.jpg
+exiftool -all= -P -overwrite_original *.mp4
+```
